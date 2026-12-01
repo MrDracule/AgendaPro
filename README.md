@@ -1,59 +1,171 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Agenda PRO
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Sistema de Gerenciamento de Contatos e Agendamentos**
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 1. Informações do Aluno
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- **Número do aluno:** 11
+- **Nome completo:** EDILSON MENEZES MAIA
+- **Projeto:** Agenda PRO
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 2. Sobre o Projeto
 
-## Learning Laravel
+O **Agenda PRO** é uma aplicação web desenvolvida com o objetivo de facilitar o gerenciamento e a organização de contatos por meio de uma interface intuitiva e funcional.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+O sistema permite cadastrar, visualizar, pesquisar, editar e excluir contatos, oferecendo recursos para otimizar a administração das informações e proporcionar uma experiência prática ao usuário.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 3. Funcionalidades Implementadas
 
-## Laravel Sponsors
+O sistema conta com as seguintes funcionalidades:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Autenticação de usuários:** sistema de acesso com gerenciamento de usuários e permissões.
+- **Gerenciamento de contatos:** cadastro, consulta, edição e exclusão de contatos.
+- **Pesquisa de contatos:** busca de registros para facilitar a localização de informações.
+- **Upload de imagens:** possibilidade de adicionar fotografias aos contatos.
+- **Exportação de dados:** geração de documentos PDF com informações dos contatos.
+- **Dashboard:** painel inicial com indicadores e estatísticas do sistema.
+- **Controle de acesso:** diferenciação de permissões entre usuários e administradores.
+- **Interface responsiva:** organização visual para facilitar a navegação e utilização do sistema.
+- **Notificações:** mensagens de feedback para informar o resultado das operações realizadas.
 
-### Premium Partners
+## 4. Tecnologias Utilizadas
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+O desenvolvimento do Agenda PRO utiliza as seguintes tecnologias:
 
-## Contributing
+| Tecnologia | Aplicação |
+|---|---|
+| PHP 8.2 | Linguagem de programação principal |
+| Laravel 12 | Framework de desenvolvimento |
+| MySQL | Sistema de gerenciamento de banco de dados |
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização da interface |
+| JavaScript | Interatividade |
+| Bootstrap | Componentes e organização visual |
+| DataTables | Organização e pesquisa de registros |
+| Composer | Gerenciamento de dependências PHP |
+| DomPDF | Geração de documentos PDF |
+| XAMPP | Ambiente de desenvolvimento local |
+| Git e GitHub | Versionamento e hospedagem do código |
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 5. Requisitos para Execução
 
-## Code of Conduct
+Para executar o projeto localmente, é necessário possuir:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- PHP 8.2 ou superior.
+- Composer instalado.
+- MySQL.
+- XAMPP ou outro ambiente compatível.
+- Git (opcional, para clonar o repositório).
 
-## Security Vulnerabilities
+## 6. Como Executar o Projeto
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 6.1. Clonar o repositório
 
-## License
+Abra o terminal e execute:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+git clone https://github.com/MrDracule/AgendaPro
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd agendaEdi
+```
+
+### 6.2. Instalar as dependências
+
+Execute:
+
+```bash
+composer install
+```
+
+### 6.3. Configurar o ambiente
+
+Crie o arquivo `.env` a partir do modelo:
+
+```bash
+copy .env.example .env
+```
+
+Gere a chave da aplicação:
+
+```bash
+php artisan key:generate
+```
+
+### 6.4. Configurar o banco de dados
+
+Crie um banco de dados MySQL com o nome:
+
+```sql
+CREATE DATABASE agendapro;
+```
+
+Configure as credenciais no arquivo `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=agendapro
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Caso utilize outras credenciais, ajuste os valores conforme sua configuração local.
+
+### 6.5. Executar as migrações
+
+Execute:
+
+```bash
+php artisan migrate
+```
+
+### 6.6. Configurar o armazenamento
+
+Execute:
+
+```bash
+php artisan storage:link
+```
+
+### 6.7. Iniciar a aplicação
+
+Execute:
+
+```bash
+php artisan serve
+```
+
+A aplicação estará disponível no endereço:
+
+http://127.0.0.1:8000
+
+---
+
+## 7. Estrutura do Projeto
+
+O projeto segue a arquitetura MVC (Model-View-Controller), utilizada pelo Laravel para organizar e separar as responsabilidades da aplicação.
+
+- **Models:** responsáveis pela representação e interação com os dados.
+- **Views:** responsáveis pela interface apresentada ao usuário.
+- **Controllers:** responsáveis pelo processamento das requisições e regras de negócio.
+- **Routes:** responsáveis pelo gerenciamento das rotas da aplicação.
+- **Migrations:** responsáveis pela estruturação do banco de dados.
+
+## 8. Considerações Finais
+
+O Agenda PRO foi desenvolvido como projeto acadêmico, aplicando conceitos de desenvolvimento web, programação orientada a objetos, integração com banco de dados, autenticação, controle de acesso e organização de aplicações utilizando o framework Laravel.
+
+O projeto representa a aplicação prática dos conhecimentos adquiridos durante o processo de aprendizagem, buscando desenvolver uma solução funcional, organizada e de fácil utilização.
+
+---
+
+**Desenvolvido por:** EDILSON MENEZES
+
+**Projeto acadêmico — Agenda PRO**
